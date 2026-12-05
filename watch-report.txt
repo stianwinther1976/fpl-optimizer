@@ -1,0 +1,13 @@
+NEXT DEADLINE: GW14 at 2026-12-05T11:00:00Z (0d 3h away)
+SQUAD 946779: Mr. Excel — bank £0.4m, free transfers unknown from this endpoint (the app computes them)
+FLAGGED: none
+PRICE MOVES:
+  Gabriel (ARS): +0.1m this gameweek
+  Palmer (CHE): -0.1m this gameweek
+  Rogers (CHE): -0.1m this gameweek
+  Ødegaard (ARS): -0.1m this gameweek
+  Wirtz (LIV): +0.2m this gameweek
+  Evanilson (BOU): +0.1m this gameweek
+  N.Jackson (AVL): -0.1m this gameweek
+  Trafford (LEE): +0.1m this gameweek
+STATUS: SPEAK
