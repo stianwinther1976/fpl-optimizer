@@ -1,0 +1,13 @@
+NEXT DEADLINE: GW15 at 2026-12-12T13:30:00Z (0d 7h away)
+SQUAD 946779: Mr. Excel — bank £0.0m, free transfers unknown from this endpoint (the app computes them)
+FLAGGED: none
+PRICE MOVES:
+  Vuskovic (BHA): +0.1m this gameweek
+  De Cuyper (BHA): +0.1m this gameweek
+  Barnes (NEW): +0.1m this gameweek
+  Wirtz (LIV): +0.1m this gameweek
+  Isak (LIV): -0.1m this gameweek
+  N.Jackson (AVL): -0.1m this gameweek
+  Verbruggen (BHA): +0.1m this gameweek
+  McGinn (AVL): -0.1m this gameweek
+STATUS: SPEAK
